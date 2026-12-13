@@ -274,10 +274,35 @@ $$
 
 or $2.72.
 
+
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+Imagine you want to save money into an account with a rate of 5% compounded yearly, how much will the balance be in 10 years if
+
+- a) the initial deposit is 1000 USD, and
+- b) you do not take out or put money into the account during the 10 years?
+
+To solve this we can use the following formula:
+
+$$
+P_0(1+rt)^n
+$$
+
+where:
+
+- $P_0$ = initial deposit
+- $r$ = annualised interest rate
+- $t$ = length of compounding periods in years
+- $n$ = number of compounding periods
+
+$r=5\%$, $t=1$ (due to yearly compounding), and $n=10$.
+
+Therefore:
+
+$$
+1,000\times(1+0.05\times1)^{10}\approx1,628.89
+$$
+
 
 
 ## Spreadsheet
