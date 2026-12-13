@@ -115,10 +115,164 @@ $$
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 1 (from Exercise Sheet 1)
 
-Question, then your solution.
+Suppose you put £700 in a bank account with nominal interest rate 3%.
 
+#### (a) How much money will be in the bank account three years from now?
+
+Sanity check: Because of compounding, (iv) > (ii) > (iii) > (i).
+
+**(i) Compounded annually**
+
+$$
+700(1+0.03)^3 \approx 764.91
+$$
+
+**(ii) Compounded monthly**
+
+$$
+700\left(1+\frac{0.03}{12}\right)^{36}
+\approx 765.84
+$$
+
+**(iii) Compounded semi-annually**
+
+$$
+700\left(1+\frac{0.03}{2}\right)^6
+\approx 765.41
+$$
+
+**(iv) Compounded continuously**
+
+$$
+700e^{0.03\times3}\approx765.92
+$$
+
+#### (b) Find the effective interest rates for each case.
+
+**(i) Compounded annually**
+
+$n=1$
+
+$$
+r_{\text{eff}}=\left(1+\frac{0.03}{1}\right)^1-1
+=0.03
+$$
+
+or 3%.
+
+**(ii) Compounded monthly**
+
+$n=12$
+
+$$
+r_{\text{eff}}=\left(1+\frac{0.03}{12}\right)^{12}-1
+\approx0.03041595691
+$$
+
+or 3.04%.
+
+**(iii) Compounded semi-annually**
+
+$n=2$
+
+$$
+r_{\text{eff}}=\left(1+\frac{0.03}{2}\right)^2-1
+=0.030225
+$$
+
+or 3.02%.
+
+**(iv) Compounded continuously**
+
+$n\to\infty$
+
+$$
+r_{\text{eff}}=e^{0.03}-1
+\approx0.03045453395
+$$
+
+or 3.05%.
+
+#### (c) Suppose the inflation rate is 2%. Calculate the inflation-adjusted interest rate for each case.
+
+Inflation rate = 2%.
+
+**(i) Compounded annually**
+
+$$
+r_{\text{real}}=\frac{1+0.03}{1+0.02}-1
+\approx0.009804
+$$
+
+**(ii) Compounded monthly**
+
+$$
+r_{\text{real}}=\frac{1+0.03041595691}{1+0.02}-1
+\approx0.01021172246
+$$
+
+**(iii) Compounded semi-annually**
+
+$$
+r_{\text{real}}=\frac{1+0.030225}{1+0.02}-1
+\approx0.0100245098
+$$
+
+**(iv) Compounded continuously**
+
+$$
+r_{\text{real}}=\frac{1+0.03045453395}{1+0.02}-1
+\approx0.01024954309
+$$
+
+#### (d) Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1,000?
+
+Assume semi-annual compounding.
+
+$$
+700\left(1+\frac{0.03}{2}\right)^{2t}
+\geq1000
+$$
+
+$$
+(1.015)^{2t}\geq\frac{10}{7}
+$$
+
+$$
+1.015^t\geq\sqrt{\frac{10}{7}}
+$$
+
+$$
+\log_{1.015}\sqrt{\frac{10}{7}}\leq t
+$$
+
+$$
+11.978\lesssim t
+$$
+
+Therefore, $t=12$ years.
+
+---
+
+### Exercise 8 (from Exercise Sheet 1)
+
+Consider a deposit of $1 that accrues a nominal interest rate of 100% compounded n times a year. Calculate how much money you will have in the bank in one year as n tends to infinity.
+
+$$
+\lim_{n\to\infty}
+\left(1+\frac{1\times1}{n}\right)^n
+=e^{1\times1}
+$$
+
+Therefore,
+
+$$
+1\times e^{1\times1}\approx2.718281828
+$$
+
+or $2.72.
 
 ## My example
 
