@@ -39,6 +39,9 @@ $$
 PV = \frac{C}{(1+r/12)^n}
 $$
 
+Where n = number of months
+
+
 $$
 PV = Ce^{-rt}
 $$
@@ -59,7 +62,7 @@ $$
 NPV = \sum_{i=1}^{n}C_i e^{-rt_i}
 $$
 
-In cases where the future cash flows are all the same value and occur in the same interval (i.e. monthly), the discount factors become a geometric sum, and we can use the following formula:
+In cases where the future cash flows are all the same value and occur in the same interval (i.e. monthly) and the discount rate remains constant, the discount factors become a geometric sum, and we can use the following formula:
 
 $$
 S = \frac{x^a-x^{b+1}}{1-x}
@@ -73,7 +76,7 @@ $$
 PV = \frac{C}{r}
 $$
 
-**NOTE:** This assumes the interest rate doesn’t change and the first payment occurs one period from today.
+**NOTE:** This assumes the interest rate is > 0,  doesn’t change and the first payment occurs one period from today.
 
 ### 2.3 Balancing Assets and Liabilities
 
@@ -115,7 +118,7 @@ $$
 NPV(r) = C_0 + \sum_{i=1}^{n}\frac{C_i}{(1+r)^{t_i}} = 0
 $$
 
-If the initial cash flow is negative, and the rest are positive, there exists one unique value for the IRR. In cases where this condition doesn’t hold, there could be multiple IRRs or no IRRS.
+If the initial cash flow is negative, and the rest are positive, there exists one unique value for the IRR. In cases where this condition doesn’t hold, there could be multiple IRRs, 1 IRR or no IRRS.
 
 ### 2.5 Market Risk
 
