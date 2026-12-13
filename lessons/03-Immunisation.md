@@ -1,4 +1,3 @@
-```markdown
 # Week 3 – Immunisation
 
 ## Summary
@@ -151,4 +150,4 @@ c_+(r_0)\geq c_-(r_0)
 $$
 
 (i.e. convexity of assets is larger than or equal to that of liabilities.)
-```
+
