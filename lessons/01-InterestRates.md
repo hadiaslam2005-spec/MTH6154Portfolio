@@ -64,7 +64,7 @@ $$
 \left(1+\frac{0.04}{12}\right)^{12}-1
 $$
 
-which is 4.07%, (higher than 4%)
+which is 4.07%, (higher than 4%).
 
 ### The Yield Curve
 
@@ -98,7 +98,7 @@ $$
 
 Over time the price of goods and services tends to go up, inflation is the increase in prices, usually found by the CPI or consumer price index.
 
-Because of inflation, even we get a return on say 5% in a year, we don’t actually get to buy 5% more goods. That 5% is the nominal rate, to find out how many goods we can buy or how much our wealth actually increased we need the real interest rate.
+Because of inflation, even if we get a return on say 5% in a year, we don’t actually get to buy 5% more goods. That 5% is the nominal rate, to find out how many goods we can buy or how much our wealth actually increased we need the real interest rate.
 
 $$
 r_{\text{real}}=\frac{1+r}{1+i}-1
