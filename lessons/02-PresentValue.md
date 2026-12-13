@@ -130,3 +130,148 @@ A few of which are:
 - **Credit risk:** The risk of someone not fulfilling their financial obligation.
 
 Bearing this in mind, it’s important to note that changes in interest rates (a market risk), can cause changes in the NPV of an investment.
+
+
+## Solved Exercises
+
+### Question 2
+
+**Company A:**
+
+$$
+C_1 = £65,000,\quad C_2 = £75,000,\quad C_3 = £115,000
+$$
+
+**Company B:**
+
+$$
+C_0 = £15,000,\quad C_1=C_2=C_3=£79,000
+$$
+
+$$
+r=3.75\%
+$$
+
+#### i) Annual compounding
+
+**Company A:**
+
+$$
+NPV=\frac{65000}{1+0.0375}
++\frac{75000}{(1+0.0375)^2}
++\frac{115000}{(1+0.0375)^3}
+$$
+
+$$
+NPV=£235,302.31
+$$
+
+**Company B:**
+
+$$
+NPV=15000+79000
+\left(
+\frac{\frac{1}{1.0375}-\frac{1}{(1.0375)^4}}
+{1-\frac{1}{1.0375}}
+\right)
+$$
+
+$$
+NPV=£235,276.57
+$$
+
+#### ii) Continuous compounding
+
+**Company A:**
+
+$$
+NPV=65000e^{-0.0375}
++75000e^{-0.0375\times2}
++115000e^{-0.0375\times3}
+$$
+
+$$
+NPV=£234,952.09
+$$
+
+**Company B:**
+
+$$
+NPV=15000+79000
+\left(
+\frac{e^{-0.0375}-e^{-0.0375\times4}}
+{1-e^{-0.0375}}
+\right)
+$$
+
+$$
+NPV=£234,978.28
+$$
+
+### Question 4
+
+$$
+r=4\%,\quad C=£2,500
+$$
+
+#### a) First payment is next year
+
+$$
+PV=\frac{2500}{0.04}=£62,500
+$$
+
+#### b) First payment is today
+
+$$
+PV=62500+2500=£65,000
+$$
+
+#### c) First payment is in 10 years
+
+$$
+PV=62500-2500
+\left(
+\frac{\frac{1}{1.04}-\frac{1}{1.04^{10}}}
+{1-\frac{1}{1.04}}
+\right)
+$$
+
+$$
+PV=£43,911.67
+$$
+
+
+## My Worked Example
+
+You are offered:
+
+- **Option A:** \$15,000 which you receive in 15 years.
+- **Option B:** \$950 annually (received at the end of each year) for 15 years.
+
+Which should you choose? (Given a rate of 4% compounded annually)
+
+### Option A
+
+$$
+NPV=\frac{15000}{1.04^{15}}
+$$
+
+$$
+NPV=\$8,328.97
+$$
+
+### Option B
+
+$$
+NPV=950\left(
+\frac{\frac{1}{1.04}-\frac{1}{1.04^{16}}}
+{1-\frac{1}{1.04}}
+\right)
+$$
+
+$$
+NPV=\$10,562.47
+$$
+
+Therefore, Option B is more valuable.
+
