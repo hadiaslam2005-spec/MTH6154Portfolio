@@ -307,5 +307,10 @@ $$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+This Excel spreadsheet contains a 10-year Savings Account Calculator.
+
+To use it, simply change the initial deposit and interest rate (highlighted in yellow) to your desired values. The calculator will show the yearly changes in your account balance and the total interest earned over the investment period.
+
+**Important note:** The investment period is fixed at 10 years, and the calculator assumes annual compounding.
+
+[Download the Excel spreadsheet](../spreadsheets/01-InterestRates.xlsx)
