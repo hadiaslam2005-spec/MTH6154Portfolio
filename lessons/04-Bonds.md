@@ -79,6 +79,39 @@ Where:
 - $V$ is the price of the bond.
 
 
+
+## Solved Exercises
+
+### Question 1
+
+Coupon payments:
+
+$$
+C=\frac{0.06\times200000}{2}=£6,000
+$$
+
+The cash flows occur at times $t=1,2,3,4,5,6$, where each period represents half a year.
+
+| Time (half-year periods) | Cash flow |
+|---|---:|
+| 1 | £6,000 |
+| 2 | £6,000 |
+| 3 | £6,000 |
+| 4 | £6,000 |
+| 5 | £6,000 |
+| 6 | £206,000 |
+
+### Question 3
+
+The connection between a zero-coupon bond and the discount factor is that the discount factor multiplied by the face value of the zero-coupon bond equals the fair price or fair value of the bond.
+
+$$
+P=D(T)\times F
+$$
+
+Therefore, if the face value is one, then the discount factor is equal to the price or fair value of the bond.
+
+
 ## My Worked Example
 
 What is the fair value of a bond that matures in two years with a face value of \$500 and an annual coupon rate of 4%, with semi-annual coupon payments?
