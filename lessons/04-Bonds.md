@@ -140,3 +140,12 @@ V=\$490.60
 $$
 
 Therefore, the fair value of the bond is \$490.60.
+
+
+## Spreadsheet
+
+This is a simple Bond Pricing Calculator. The user can change the input variables (highlighted in yellow) including the Face Value, Coupon rate, Discount rate, years to maturity, coupon payment frequency and redemption rate. 
+
+The Bond Calculator will output useful outputs (highlighted in green) like value of coupon payments, redemption amount and Fair Value of the bond. 
+
+[Download the Bond Pricing Calculator](../spreadsheets/04-Bonds.xlsx)
