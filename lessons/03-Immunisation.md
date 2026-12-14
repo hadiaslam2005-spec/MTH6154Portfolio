@@ -504,3 +504,14 @@ $$
 the zero-order immunisation condition is not met.
 
 Therefore, the position is not Reddington immune.
+
+
+## Spreadsheet
+
+Users can input 5 cashflows received at the end of the year and the discount rate (all highlighted in yellow).
+
+The calculator will output the NPV, Duration and Convexity.
+
+Note: The calculator assumes a consitent discount rate for all periods. 
+
+[Download the Duration and Convexity Calculator](../spreadsheets/03-Immunisation.xlsx)
