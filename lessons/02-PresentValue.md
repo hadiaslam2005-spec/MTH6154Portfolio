@@ -275,3 +275,11 @@ $$
 
 Therefore, Option B is more valuable.
 
+
+## Spreadsheet
+
+This is a simple car loan repayment calculator. The user can change the variables highlighted in yellow, including the car price, down payment, annual interest rate and repayment period.
+
+The spreadsheet automatically generates the repayment schedule and calculates the monthly payments, outstanding loan balance and total interest paid.
+
+[Download the Car Loan Repayment Calculator](../spreadsheets/02-PresentValue.xlsx)
