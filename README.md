@@ -12,7 +12,7 @@ module MTH6154 Financial Mathematics I.
 | 3 | Immunisation | [notes](lessons/03-Immunisation.md)| |
 | 4 | Bonds | [notes](lessons/04-Bonds.md)| |
 | 5 | Stochastic interest rates |[notes](lessons/05-StochasticRates.md) | |
-| 6 | Equities and derivatives | | |
+| 6 | Equities and derivatives |[notes](lessons/06-EquitiesAndDerivatives.md) | |
 
 
 ## AI use
