@@ -151,3 +151,265 @@ $$
 
 (i.e. convexity of assets is larger than or equal to that of liabilities.)
 
+
+## Solved Exercises
+
+### Question 2
+
+Nominal interest rate: 4%, continuously compounded.
+
+#### a) Investment
+
+**Present Value:**
+
+$$
+PV=1000e^{-0.04\times2}+500e^{-0.04\times3}
+$$
+
+$$
+PV=£1,366.58
+$$
+
+**Duration:**
+
+$$
+NPV'(r_0)=-(2000e^{-0.04\times2}+1500e^{-0.04\times3})
+$$
+
+$$
+NPV'(r_0)=-3176.61
+$$
+
+$$
+\tau=-\frac{NPV'(r_0)}{NPV(r_0)}
+=-\frac{-3176.61}{1366.58}
+$$
+
+$$
+\tau=2.32\text{ years}
+$$
+
+**Effective Duration:**
+
+Effective duration is equal to duration due to continuous compounding.
+
+$$
+\tau_{\text{eff}}=\tau=2.32\text{ years}
+$$
+
+**Convexity:**
+
+$$
+NPV''(r_0)=4000e^{-0.04\times2}+4500e^{-0.04\times3}
+$$
+
+$$
+NPV''(r_0)=7683.61
+$$
+
+$$
+c=\frac{NPV''(r_0)}{NPV(r_0)}
+=\frac{7683.61}{1366.58}
+=5.6225
+$$
+
+#### b) Liability
+
+**Present Value:**
+
+$$
+PV=-1500e^{-0.04\times3}-1500e^{-0.04\times4}
+$$
+
+$$
+PV=-£2,608.60
+$$
+
+**First Derivative:**
+
+$$
+NPV'(r_0)=4500e^{-0.04\times3}+6000e^{-0.04\times4}
+$$
+
+$$
+NPV'(r_0)=9104
+$$
+
+**Second Derivative:**
+
+$$
+NPV''(r_0)=-13500e^{-0.04\times3}-24000e^{-0.04\times4}
+$$
+
+$$
+NPV''(r_0)=-32424.88
+$$
+
+**Duration and Effective Duration:**
+
+$$
+\tau=\tau_{\text{eff}}
+=-\frac{9104}{-2608.60}
+$$
+
+$$
+\tau=\tau_{\text{eff}}=3.49\text{ years}
+$$
+
+**Convexity:**
+
+$$
+c=\frac{-32424.88}{-2608.60}=12.43
+$$
+
+### Question 3
+
+**Liabilities:**
+
+- £20 million in 10 years.
+- £40 million in 15 years.
+
+**Assets:**
+
+- A 25-year zero-coupon bond paying £P million.
+- £Q million in the bank.
+
+Interest rate: 7%, continuously compounded.
+
+#### a) First-order Immunisation
+
+The NPV of the entire portfolio is:
+
+$$
+NPV(r_0)=-20e^{-0.07\times10}
+-40e^{-0.07\times15}
++Pe^{-0.07\times25}+Q
+$$
+
+The first derivative is:
+
+$$
+NPV'(r_0)=200e^{-0.07\times10}
++600e^{-0.07\times15}
+-25Pe^{-0.07\times25}
+$$
+
+Let
+
+$$
+x=e^{-0.07}
+$$
+
+For first-order immunisation:
+
+$$
+NPV(r_0)=0
+$$
+
+$$
+NPV'(r_0)=0
+$$
+
+Therefore:
+
+$$
+-20x^{10}-40x^{15}+Px^{25}+Q=0
+$$
+
+$$
+200x^{10}+600x^{15}-25Px^{25}=0
+$$
+
+Rearranging for P:
+
+$$
+P=\frac{200x^{10}+600x^{15}}{25x^{25}}
+$$
+
+$$
+P=£71.19\text{ million}
+$$
+
+Therefore:
+
+$$
+Q=20x^{10}+40x^{15}
+-\left(\frac{200x^{10}+600x^{15}}{25x^{25}}\right)x^{25}
+$$
+
+$$
+Q=£11.56\text{ million}
+$$
+
+#### b) Reddington Immunisation
+
+$$
+c=\frac{NPV''(r_0)}{NPV(r_0)}
+$$
+
+We cannot use the convexity of the entire portfolio because its NPV is zero. We must separate the assets and liabilities.
+
+**Assets:**
+
+$$
+NPV_A(r_0)=Pe^{-0.07\times25}+Q
+$$
+
+$$
+NPV_A'(r_0)=-25Pe^{-0.07\times25}
+$$
+
+$$
+NPV_A''(r_0)=625Pe^{-0.07\times25}
+$$
+
+**Liabilities:**
+
+$$
+NPV_L(r_0)=-20e^{-0.07\times10}
+-40e^{-0.07\times15}
+$$
+
+$$
+NPV_L'(r_0)=200e^{-0.07\times10}
++600e^{-0.07\times15}
+$$
+
+$$
+NPV_L''(r_0)=-2000e^{-0.07\times10}
+-9000e^{-0.07\times15}
+$$
+
+**Convexity of Assets:**
+
+$$
+c_A=\frac{NPV_A''(r_0)}{NPV_A(r_0)}
+$$
+
+$$
+c_A=\frac{7731.85}{23.93}=323.10
+$$
+
+**Convexity of Liabilities:**
+
+$$
+c_L=\frac{NPV_L''(r_0)}{NPV_L(r_0)}
+$$
+
+$$
+c_L=\frac{-4142.61}{-23.93}=173.11
+$$
+
+Therefore:
+
+$$
+c_A>c_L
+$$
+
+The portfolio is therefore Reddington immunised.
+
+#### c) Five-year Zero-coupon Bonds
+
+If instead of a 25-year zero-coupon bond, they owned a five-year zero-coupon bond, then the duration of the assets would fall and therefore would not match the duration of their liabilities, whose minimum of 10 years is greater than the maximum of five years for the assets.
+
+Therefore, the duration of the assets would not match the duration of the liabilities and first-order immunisation would not be achieved.
