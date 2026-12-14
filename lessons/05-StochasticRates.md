@@ -304,3 +304,12 @@ $$
 $$
 f_{1,3}\approx4.5\%
 $$
+
+
+## Spreadsheet
+
+Users can enter the necessary spot rates and maturities (highlighted in yellow)
+
+The Calculator will output the implied Forward Rate. 
+
+[Download the Forward Interest Rate Calculator](../spreadsheets/05-StochasticRates.xlsx)
