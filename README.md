@@ -17,5 +17,7 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
-my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
+- Clarification of mathematical concepts.
+- Checking calculations and troubleshooting Excel formulas.
+- Help with Markdown and LaTeX formatting.
+- Technical assistance with GitHub and Excel.
