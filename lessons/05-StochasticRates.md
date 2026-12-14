@@ -277,3 +277,30 @@ No, they should not be equal.
 $$
 \mathbb{E}(e^R)\neq e^{\mathbb{E}(R)}
 $$
+
+
+## My Worked Example
+
+Find the fair forward rate, $f_{1,3}$, given the following spot rates:
+
+- 1-year spot rate = 3%
+- 2-year spot rate = 3.5%
+- 3-year spot rate = 4%
+
+Since we are looking for $f_{1,3}$, we only need the 1-year and 3-year spot rates.
+
+We can then use the formula:
+
+$$
+(1+f_{1,3})^2=\frac{(1.04)^3}{(1.03)^1}
+$$
+
+Rearranging:
+
+$$
+f_{1,3}=\sqrt{\frac{1.04^3}{1.03}}-1
+$$
+
+$$
+f_{1,3}\approx4.5\%
+$$
