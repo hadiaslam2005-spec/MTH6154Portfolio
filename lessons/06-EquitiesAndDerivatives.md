@@ -209,3 +209,14 @@ $$
 $$
 P(K,T)\approx\$17.62
 $$
+
+
+## Spreadsheet
+
+The user can edit the option premium and the strike price (highlighted in yellow).
+
+The calculator will calculate the payoff and the profit for bot call and put options. 
+
+Note: The calculator is limited to Underlying asset prices at expiry between 0-150usd. 
+
+[Download the Call and Put Payoff and Profit Calculator](../spreadsheets/06-EquitiesAndDerivatives.xlsx)
