@@ -170,3 +170,110 @@ $$
 $$
 
 **NOTE:** The additional variance term in the exponent is called the convexity adjustment. Also, the assumptions we made are not all entirely realistic, mainly assumptions 2 and 3.
+
+
+## Solved Exercises
+
+### Question 1
+
+We are given the random variable:
+
+$$
+R=
+\begin{cases}
+0.03 & \text{with probability }0.3\\
+0.035 & \text{with probability }0.7
+\end{cases}
+$$
+
+#### a) Continuous Compounding
+
+We will have $Pe^R$ at the end, but we do not know what its value will be since it is a random variable.
+
+$$
+Pe^R=
+\begin{cases}
+Pe^{0.03} & \text{with probability }0.3\\
+Pe^{0.035} & \text{with probability }0.7
+\end{cases}
+$$
+
+The expected value is simply a weighted average:
+
+$$
+\mathbb{E}(Pe^R)=0.3Pe^{0.03}+0.7Pe^{0.035}
+$$
+
+$$
+=P(0.3e^{0.03}+0.7e^{0.035})
+$$
+
+$$
+\approx 1.03407P
+$$
+
+#### b) Effective Interest Rate
+
+We will have $P(1+R)$, but we do not know what its value will be as it is a random variable.
+
+$$
+P(1+R)=
+\begin{cases}
+P(1.03) & \text{with probability }0.3\\
+P(1.035) & \text{with probability }0.7
+\end{cases}
+$$
+
+The expected value is simply a weighted sum:
+
+$$
+\mathbb{E}(P(1+R))=0.3P(1.03)+0.7P(1.035)
+$$
+
+$$
+=P(0.3(1.03)+0.7(1.035))
+$$
+
+$$
+=1.0335P
+$$
+
+### Question 2
+
+#### a) Expected Interest Rate
+
+$$
+\mathbb{E}(R)=0.3(0.03)+0.7(0.035)
+$$
+
+$$
+=0.0335=3.35\%
+$$
+
+#### b) Growth Factor Using the Expected Rate
+
+$$
+e^{\mathbb{E}(R)}=e^{0.0335}
+$$
+
+$$
+\approx 1.03406744
+$$
+
+#### c) Expected Growth Factor
+
+$$
+\mathbb{E}(e^R)=0.3e^{0.03}+0.7e^{0.035}
+$$
+
+$$
+\approx 1.034070156
+$$
+
+#### d) Comparison
+
+No, they should not be equal.
+
+$$
+\mathbb{E}(e^R)\neq e^{\mathbb{E}(R)}
+$$
