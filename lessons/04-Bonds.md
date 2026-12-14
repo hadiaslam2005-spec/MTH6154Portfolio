@@ -77,3 +77,33 @@ Where:
 - $R$ is the redemption rate.
 - $t_i$ are the times of the cash flows.
 - $V$ is the price of the bond.
+
+
+## My Worked Example
+
+What is the fair value of a bond that matures in two years with a face value of \$500 and an annual coupon rate of 4%, with semi-annual coupon payments?
+
+Assume a discount rate of 5% per annum, compounded semi-annually, and that the bond is redeemed at par.
+
+To find the answer, we need to find the present value of all future cash flows.
+
+### Coupon Payments
+
+$$
+C=\frac{0.04\times500}{2}=\$10
+$$
+
+### Fair Value of the Bond
+
+$$
+V=\frac{10}{(1+\frac{0.05}{2})}
++\frac{10}{(1+\frac{0.05}{2})^2}
++\frac{10}{(1+\frac{0.05}{2})^3}
++\frac{510}{(1+\frac{0.05}{2})^4}
+$$
+
+$$
+V=\$490.60
+$$
+
+Therefore, the fair value of the bond is \$490.60.
