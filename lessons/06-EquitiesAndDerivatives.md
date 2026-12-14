@@ -131,3 +131,81 @@ It is never optimal to exercise an American call option early under the followin
 - Interest rates are positive.
 
 Under these conditions, American and European calls have equal prices.
+
+
+## Solved Exercises
+
+### Question 1
+
+#### a) Forward Contract
+
+A forward contract is an agreement between two parties to buy or sell, depending on which perspective we are looking from, a good for a fixed, predetermined price at a set time.
+
+#### b) European Call Option
+
+A European call option is an agreement where the call option buyer purchases the option to buy an agreed good at an agreed price at an agreed time.
+
+They are able to exercise this option only at the call option's expiry and not earlier. It is up to their discretion whether or not they want to exercise it.
+
+#### c) American Put Option
+
+An American put option is an option to sell a good for a predetermined price at or before a predetermined expiry date.
+
+The difference between American options and European options is that American options can be exercised before the expiry date.
+
+Therefore, an American put option holder can choose to sell their good at the predetermined price at or before the expiry date.
+
+### Question 3
+
+Under annual compounding, the discount factor is:
+
+$$
+D(T)=\frac{1}{(1+r)^T}
+$$
+
+Under continuous compounding, the discount factor becomes:
+
+$$
+D(T)=\frac{1}{e^{rT}}
+$$
+
+Therefore, put-call parity becomes:
+
+$$
+C(K,T)-P(K,T)=S_0-\frac{K}{e^{rT}}
+$$
+
+## My Worked Example
+
+Given the following information:
+
+- Call option price: $C(K,T)$ = \$10
+- Strike price: $K$ = \$50
+- Time to expiry: $T$ = 1 year
+- Current share price: $S_0$ = \$40
+
+And given the discount factor:
+
+$$
+D(T)=\frac{1}{1.05}
+$$
+
+Find the price of the corresponding put option, $P(K,T)$.
+
+### Answer
+
+Using put-call parity:
+
+$$
+10-P(K,T)=40-\frac{50}{1.05}
+$$
+
+Rearranging:
+
+$$
+P(K,T)=-30+\frac{50}{1.05}
+$$
+
+$$
+P(K,T)\approx\$17.62
+$$
