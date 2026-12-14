@@ -413,3 +413,94 @@ The portfolio is therefore Reddington immunised.
 If instead of a 25-year zero-coupon bond, they owned a five-year zero-coupon bond, then the duration of the assets would fall and therefore would not match the duration of their liabilities, whose minimum of 10 years is greater than the maximum of five years for the assets.
 
 Therefore, the duration of the assets would not match the duration of the liabilities and first-order immunisation would not be achieved.
+
+
+## My Worked Example
+
+How well protected are the following cash flows against changes in interest rates?
+
+- Year 3: −\$200
+- Year 7: \$800
+- Year 10: \$500
+
+All cash flows occur at the end of their respective years.
+
+Assume a continuously compounded interest rate of 5%.
+
+We are going to see if the position is Reddington immune.
+
+### Assets
+
+**Net Present Value:**
+
+$$
+NPV_+(r_0)=800e^{-0.05\times7}+500e^{-0.05\times10}
+$$
+
+$$
+NPV_+(r_0)=\$867.02
+$$
+
+**First Derivative (Delta):**
+
+$$
+NPV'_+(r_0)=-5600e^{-0.05\times7}-5000e^{-0.05\times10}
+$$
+
+$$
+NPV'_+(r_0)=-6978.91
+$$
+
+**Second Derivative (Gamma):**
+
+$$
+NPV''_+(r_0)=39200e^{-0.05\times7}+50000e^{-0.05\times10}
+$$
+
+$$
+NPV''_+(r_0)=57950.31
+$$
+
+### Liabilities
+
+**Net Present Value:**
+
+$$
+NPV_-(r_0)=200e^{-0.05\times3}
+$$
+
+$$
+NPV_-(r_0)=\$172.14
+$$
+
+**First Derivative (Delta):**
+
+$$
+NPV'_-(r_0)=-600e^{-0.05\times3}
+$$
+
+$$
+NPV'_-(r_0)=-516.42
+$$
+
+**Second Derivative (Gamma):**
+
+$$
+NPV''_-(r_0)=1800e^{-0.05\times3}
+$$
+
+$$
+NPV''_-(r_0)=1549.27
+$$
+
+### Conclusion
+
+Since
+
+$$
+NPV_+(r_0)>NPV_-(r_0)
+$$
+
+the zero-order immunisation condition is not met.
+
+Therefore, the position is not Reddington immune.
